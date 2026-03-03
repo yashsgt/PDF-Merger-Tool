@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF Merger Tool</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle at top left, #1f2937, #0f172a);
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(25px);
+            padding: 45px;
+            width: 460px;
+            border-radius: 22px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            text-align: center;
+            color: #f1f5f9;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        p {
+            font-size: 14px;
+            margin-bottom: 30px;
+            color: #cbd5e1;
+        }
+
+        input[type="file"] {
+            width: 100%;
+            padding: 14px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.15);
+            background-color: rgba(255,255,255,0.05);
+            color: white;
+            margin-bottom: 25px;
+            cursor: pointer;
+        }
+
+        input[type="file"]::file-selector-button {
+            background: #334155;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border-radius: 14px;
+            border: none;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            background: linear-gradient(90deg, #3b82f6, #2563eb);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(37, 99, 235, 0.5);
+        }
+
+        button:active {
+            transform: scale(0.97);
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>PDF Merger</h2>
+        <p>Combine multiple PDF files into a single document in seconds.</p>
+
+        <form action="/merge" method="POST" enctype="multipart/form-data">
+            <input type="file" name="pdf_files" multiple required>
+            <button type="submit">Merge & Download</button>
+        </form>
+
+        <div class="footer">
+            Secure • Fast Processing • Clean Interface
+        </div>
+    </div>
+
+</body>
+</html>
